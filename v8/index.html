@@ -42,9 +42,9 @@ async function run(){
  let config=JSON.parse($('assetConfig').textContent)
  let [modelRaw,skyRaw,giRaw]=await Promise.all([inlineModel(),assetBytes(config.sky,'HDRI'),config.gi?.length?assetBytes(config.gi,'GI 光照贴图'):Promise.resolve(null)])
  let loader=new GLTFLoader();loader.setMeshoptDecoder(MeshoptDecoder);let model=(await loader.parseAsync(modelRaw,'')).scene
- let scene=new T.Scene(),camera=new T.PerspectiveCamera(48,1,.08,55),renderer=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:'high-performance'})
+ let scene=new T.Scene(),camera=new T.PerspectiveCamera(48,1,.08,55),renderer=new T.WebGLRenderer({alpha:true,antialias:false,powerPreference:'high-performance'})
  renderer.setPixelRatio(window.devicePixelRatio||1);renderer.localClippingEnabled=true;renderer.outputColorSpace=T.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true
- const canvas=renderer.domElement;document.querySelector('main').append(canvas);scene.add(model)
+ const canvas=renderer.domElement;canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();$('fxstatus').textContent='GPU 内存不足，正在恢复…'});canvas.addEventListener('webglcontextrestored',()=>{renderer.shadowMap.needsUpdate=true;redraw()});document.querySelector('main').append(canvas);scene.add(model)
  const hdr=halfTexture(T,skyRaw,512,256,false);hdr.mapping=T.EquirectangularReflectionMapping
  let pm=new T.PMREMGenerator(renderer),env=pm.fromEquirectangular(hdr);scene.environment=env.texture;pm.dispose()
  let lm=giRaw?halfTexture(T,giRaw,config.giSize,config.giSize,true):null
@@ -79,7 +79,7 @@ async function run(){
  scene.add(hemi,sun)
  let skyFill=[];
  function windowFill(pos,target,power){
-  let spot=new T.SpotLight(0xfff3dc,power,9,Math.PI*.40,.96,2);spot.position.set(...pos);spot.target.position.set(...target);spot.castShadow=true;spot.shadow.mapSize.set(2048,2048);spot.shadow.bias=-.00015;spot.shadow.normalBias=.009;scene.add(spot,spot.target);skyFill.push([spot,power])
+  let spot=new T.SpotLight(0xfff3dc,power,9,Math.PI*.40,.96,2);spot.position.set(...pos);spot.target.position.set(...target);spot.castShadow=false;scene.add(spot,spot.target);skyFill.push([spot,power])
  }
  windowFill([-4.62,1.72,-2.28],[-2.50,1.10,-2.28],48);
  windowFill([-6.08,1.78,.9],[-4.25,1.15,.9],46);
@@ -89,7 +89,7 @@ async function run(){
  let dark=false,on=false,giEnabled=!!lm,ssr=true,ao=true,mode=1,inside=false,az=.58,el=.68,r=12,focus=new T.Vector3(0,.8,0),intPos=new T.Vector3(),pending=0,fxOK=renderer.capabilities.isWebGL2
  // Two real scene-space render targets: beauty+depth and view-space normal/reflectivity.
  const beauty=new T.WebGLRenderTarget(1,1,{type:T.HalfFloatType,format:T.RGBAFormat,depthBuffer:true,stencilBuffer:false})
- beauty.samples=Math.min(4,renderer.capabilities.maxSamples||0);beauty.depthTexture=new T.DepthTexture(1,1,T.UnsignedIntType);beauty.depthTexture.minFilter=beauty.depthTexture.magFilter=T.NearestFilter
+ beauty.samples=0;beauty.depthTexture=new T.DepthTexture(1,1,T.UnsignedIntType);beauty.depthTexture.minFilter=beauty.depthTexture.magFilter=T.NearestFilter
  const normals=new T.WebGLRenderTarget(1,1,{type:T.UnsignedByteType,format:T.RGBAFormat,depthBuffer:true,stencilBuffer:false})
  const normalMats=new Map()
  // Material G-buffer: octahedral view normal (RG), linear roughness (B), metallic (A).
@@ -179,7 +179,7 @@ async function run(){
   let usingGI=!!lm&&giEnabled&&!dark
   for(let m of mats){m.envMapIntensity=dark?.018:usingGI?.22:.44;if(m.lightMap)m.lightMapIntensity=usingGI?2.15:0}
   hemi.intensity=dark?.055:usingGI?.065:.32;sun.intensity=dark?0:usingGI?0:1.55;for(let [l,p] of skyFill)l.intensity=dark?0:p
-  for(let i=0;i<lamps.length;i++){let [l,p]=lamps[i];l.intensity=on?p:!usingGI&&!dark&&i>=6?p*.8:0}
+  for(let i=0;i<lamps.length;i++){let [l,p]=lamps[i];l.intensity=on?p:!usingGI&&!dark&&i>=6?p*.8:0;l.visible=l.intensity>0}
   uniforms.exposure.value=dark?1.16:usingGI?1.08:1.15
   renderer.shadowMap.needsUpdate=true;redraw()
  }
@@ -195,7 +195,7 @@ async function run(){
   renderer.setRenderTarget(beauty);renderer.setClearColor(0x000000,0);renderer.clear();renderer.render(scene,camera)
   let saved=[];let bg=scene.background;scene.background=null
   for(let o of meshes){if(!o.visible)continue;let m=Array.isArray(o.material)?o.material[0]:o.material;saved.push([o,o.material,o.visible]);if(m.transparent){o.visible=false;continue}o.material=normalMat(m)}
-  renderer.setRenderTarget(normals);renderer.setClearColor(0x000000,0);renderer.clear();renderer.render(scene,camera)
+  let ls=[hemi,sun,...skyFill.map(x=>x[0]),...lamps.map(x=>x[0])],lv=ls.map(x=>x.visible);ls.forEach(x=>x.visible=false);renderer.setRenderTarget(normals);renderer.setClearColor(0x000000,0);renderer.clear();renderer.render(scene,camera);ls.forEach((x,i)=>x.visible=lv[i])
   for(let [o,m,v] of saved){o.material=m;o.visible=v}scene.background=bg
   uniforms.invProj.value.copy(camera.projectionMatrixInverse);uniforms.proj.value.copy(camera.projectionMatrix);uniforms.aoOn.value=ao?1:0;uniforms.ssrOn.value=ssr?1:0
   renderer.setRenderTarget(null);renderer.setClearColor(0x000000,0);renderer.render(quadScene,quadCamera)
@@ -238,7 +238,7 @@ async function run(){
  }
  canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>pts.delete(e.pointerId)
  canvas.oncontextmenu=e=>e.preventDefault();canvas.onwheel=e=>{e.preventDefault();if(inside){camera.fov=T.MathUtils.clamp(camera.fov*Math.exp(e.deltaY*.001),35,95);camera.updateProjectionMatrix()}else r=T.MathUtils.clamp(r*Math.exp(e.deltaY*.001),1,65);redraw()}
- addEventListener('resize',resize);resize();if(new URLSearchParams(location.search).get('view')==='living'){activeRoom('living');interior(...rooms.living)}lighting();draw();$('loading').hidden=true;window.modelReady=true
+ addEventListener('resize',resize);resize();if(new URLSearchParams(location.search).get('view')==='living'){activeRoom('living');interior(...rooms.living)}lighting();$('loading').hidden=true;window.modelReady=true
 }
 addEventListener('DOMContentLoaded',()=>run().catch(e=>{progress('模型加载失败：'+e.message);console.error(e)}))
 </script>
