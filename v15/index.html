@@ -1,0 +1,868 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>暖木全屋 · V15</title>
+<body style="background:#f6f1e9;color:#403930;font:16px system-ui;text-align:center;padding-top:35vh">正在载入全屋 · V15
+<script>
+function finish15(T,model,mats){
+ const bytes=Uint8Array.from(atob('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'),c=>c.charCodeAt(0))
+ if(bytes.length!==7605)throw Error('GI 数据不完整')
+ const rgba=new Uint8Array(10140)
+ for(let i=0;i<2535;i++)rgba.set([...bytes.slice(i*3,i*3+3),255],4*i)
+ const grid=new T.DataTexture(rgba,15,169);grid.magFilter=grid.minFilter=T.LinearFilter;grid.needsUpdate=true
+ const mode=window.gi15={value:1}
+ model.updateMatrixWorld(true)
+ const done=new Set()
+ model.traverse(o=>{
+  if(!o.isMesh)return
+  let n=o.name,g=o.geometry,m=o.material,b=new T.Box3().setFromObject(o)
+  if(b.min.x>-2.5||b.max.z<-.36||b.min.z>2.36||!m.isMeshStandardMaterial)return
+  let cloth=n.includes('semisheer'),metal=/Stainless_steel|V14_Kitchen_metal|^Bronze_brass/.test(n)
+  if(/KITCHEN_WEST|WINDOW_WINDOW_KITCHEN|semisheer|V14_Kitchen_paper|WINDOW_frame__Cream|WINDOW_frame__V8_honey/.test(n)){
+   let p=g.attributes.position,a=new T.Vector3(),inv=o.matrixWorld.clone().invert(),pos=new T.Float32BufferAttribute(new Float32Array(3*p.count),3)
+   for(let i=0;i<p.count;i++){
+    a.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld)
+    if(a.x< -5.50&&a.z>=-.37&&a.z<=2.61&&a.y>1.04&&a.y<2.65){
+     if(!n.startsWith('WALL')||Math.abs(a.z-1.96)<.01||Math.abs(a.z+.17)<.01)a.z=(a.z-.895)*2.68/2.13+1
+     a.y=1.05+(a.y-1.05)*1.2/1.53
+    }
+    a.applyMatrix4(inv);pos.setXYZ(i,a.x,a.y,a.z)
+   }
+   g.setAttribute('position',pos);g.computeBoundingSphere();g.computeBoundingBox()
+  }
+  if(done.has(m))return
+  done.add(m)
+  if(n.includes('sage_green')){m.color.set(0xf8f8f6);m.map=null;m.roughness=.48}
+  if(n.startsWith('V14_Kitchen')&&!n.endsWith('light'))m.userData.fill=0
+  if(cloth){m.opacity=.67;m.side=T.DoubleSide;m.roughness=.93;m.alphaTest=0;m.map=null;m.color.set(0xfff9ed)}
+  if(metal){m.metalness=.93;m.roughness=.34;m.roughnessMap=null;m.metalnessMap=null;m.userData.steel15=true}
+  const old=m.onBeforeCompile,ck=m.customProgramCacheKey()
+  m.customProgramCacheKey=()=>ck+'b15'+metal+cloth
+  m.onBeforeCompile=function(sh,r){
+   old.call(this,sh,r)
+   sh.uniforms.grid15={value:grid};sh.uniforms.sun15=mode
+   sh.vertexShader='varying vec3 p15;\n'+sh.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\n p15=(modelMatrix*vec4(transformed,1.)).xyz;')
+   sh.fragmentShader='varying vec3 p15; uniform sampler2D grid15;uniform float sun15;\n'+sh.fragmentShader.replace('#include <lights_fragment_end>',`#include <lights_fragment_end>
+   vec3 w=p15;
+   float inside15=smoothstep(2.46,2.64,-w.x)*smoothstep(-.4,-.33,w.z)*(1.-smoothstep(2.32,2.43,w.z));
+   vec3 wn=inverseTransformDirection(normal,viewMatrix);
+   vec3 point15=w+.115*wn;
+   vec3 q=clamp((point15-vec3(-5.6,.06,-.32))/vec3(.21,.22,.22),vec3(0.),vec3(14.,12.,11.999));
+   vec2 tc=(q.xy+.5+vec2(0.,13.*floor(q.z)))/vec2(15.,169.);
+   vec3 gi=mix(texture2D(grid15,tc).rgb,texture2D(grid15,tc+vec2(0.,1./13.)).rgb,fract(q.z));
+   float day=max(sun15,0.);
+   float k=inside15*day;
+   vec3 L=normalize(vec3(-5.72,1.66,1.)-w);
+   float aperture=max(dot(wn,L),0.)/(1.+dot(w-vec3(-5.72,1.66,1.),w-vec3(-5.72,1.66,1.)));
+   reflectedLight.indirectDiffuse=reflectedLight.indirectDiffuse*(1.-.76*k)+k*material.diffuseColor*(gi*gi*4.9+aperture*1.12);
+   ${metal?`
+   vec3 R=reflect(normalize(w-cameraPosition),wn);
+   float d=max(.001,-R.x);
+   vec2 hit=w.zy+R.zy*(w.x+5.74)/d;
+   vec2 box=abs(hit-vec2(1.,1.65));
+   float panel=(1.-smoothstep(.99,1.58,box.x))*(1.-smoothstep(.35,.88,box.y))*step(0.,-R.x);
+   float streak=sin(w.y*1540.)*.32+.5;
+   vec3 local=vec3(.38,.24,.13)*(1.-smoothstep(-.52,.02,R.y))+vec3(.56,.51,.46)*smoothstep(.08,.82,R.y)+vec3(.08)+vec3(1.75,1.94,2.1)*panel;
+   reflectedLight.indirectSpecular=mix(reflectedLight.indirectSpecular,material.specularColor*local*(.93+.14*streak)+.28*reflectedLight.indirectSpecular,k);
+   `:''}
+   ${cloth?`
+   float fold=smoothstep(-5.59,-5.51,w.x);
+   float weave=sin(w.z*1180.)*sin(w.y*917.);
+   float trans=.17+.94*fold+.045*weave;
+   diffuseColor.a=clamp(.74-.35*trans+.06*weave,.38,.88);
+   totalEmissiveRadiance+=vec3(1.06,1.03,.96)*trans*step(0.,sun15)*(.78+.32*abs(wn.x));
+   `:''}
+   `)
+  }
+  m.needsUpdate=true
+ })
+}
+
+function refine(T,model){
+ const {sin,cos,exp,abs,pow}=Math, vec=new T.Vector3(), clamp=x=>Math.max(0,Math.min(1,x)), bell=x=>exp(-x*x)
+ model.updateMatrixWorld(true)
+ // Work in world metres on the decoded meshes. Preserve both UV channels.
+ model.traverse(o=>{
+  if(!o.isMesh)return
+  const n=o.name,g=o.geometry,m=o.material,p=g.attributes.position
+  const blue=n.includes('deep_blue'),throwCloth=n.includes('muted_woven_stripes'),teak=n.includes('amber_teak'),rug=n.includes('coarse_natural'),leaf=n.includes('botanical')
+  if(blue){m.color.multiplyScalar(1.36);m.normalScale.multiplyScalar(.82)}
+  if(rug){m.color.setRGB(.76,.69,.61);m.normalScale.multiplyScalar(1.33)}
+  if(leaf){m.color.setRGB(1.08,1.26,1.02);m.roughness=.64}
+  if(!blue&&!throwCloth&&!teak&&!leaf)return
+  const inv=o.matrixWorld.clone().invert(),out=new T.Float32BufferAttribute(new Float32Array(3*p.count),3)
+  for(let i=0;i<p.count;i++){
+   vec.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld)
+   let {x,y,z}=vec
+   if(blue&&x>1.14&&x<4.07&&y>.38&&z<.305){
+    let j=Math.round((x-1.621)/.985),a=x-1.621-.985*j,b=z+.05
+    let crease=sin(47*a+4*sin(11*b+j)+j)+.42*cos(82*a+17*b)
+    if(y<.53&&z<.149){
+     vec.y+=clamp((y-.41)*12)*(-(.028+.008*cos(j*3))*bell((a+.035*j)/.31)*bell(b/.24)+.008*crease*bell((abs(a)-.33)/.14)+.004*sin(35*b+8*a))
+    }else if(y>.53){
+     vec.z+=.017*bell(a/.25)*bell((y-.69)/.13)+.008*crease*bell((y-.59)/.11)
+     vec.y+=clamp((y-.74)*8)*(.011*sin(11*a+j*3)-.018*bell((a-.13*j)/.21))
+    }
+   }
+   if(throwCloth&&x>3.31&&x<4.01&&z>-.21&&z<.28&&y>.50&&y<.59){
+    let d=clamp((.07-z)/.274)
+    vec.y=.522+(y-.513)*(.44+.20*sin(14*x+9*z))+.004*sin(21*x+6*z)-.059*pow(d,9)
+    vec.z-=.247*d+.004*sin(24*x)
+    vec.x+=.026*sin(15*z+3*x)+.024*d
+   }
+   if(teak&&x>1.77&&x<2.99&&z<-.81&&z>-1.43&&y<.45){
+    if(y<.324){
+     let h=y/.392,cx=2.38+Math.sign(x-2.38)*(.563-.018*h),cz=-1.12+Math.sign(z+1.12)*(.261-.018*h)
+     vec.x+=(x-cx)*.23;vec.z+=(z-cz)*.23
+    }
+    if(y>.32&&y<.39)vec.y-=.017*clamp((.389-y)/.064)
+   }
+   if(leaf){
+    vec.y+=.009*sin(27*x+8*z)*sin(19*z+5*y)
+   }
+   vec.applyMatrix4(inv);out.setXYZ(i,vec.x,vec.y,vec.z)
+  }
+  g.setAttribute('position',out);g.computeBoundingSphere();g.computeBoundingBox()
+  if(blue||throwCloth||leaf){
+   const old=g.attributes.normal, saved=new T.Vector3(),norm=new T.Vector3()
+   g.deleteAttribute('normal');g.computeVertexNormals()
+   let attr=g.attributes.normal
+   for(let i=0;i<p.count;i++){
+    saved.fromBufferAttribute(old,i);norm.fromBufferAttribute(attr,i).lerp(saved,leaf?.75:.56).normalize()
+    attr.setXYZ(i,norm.x,norm.y,norm.z)
+   }
+  }
+ })
+ function put(name,geo,mat,x,y,z){
+  let o=new T.Mesh(geo,mat);o.position.set(x,y,z);o.name='V11_'+name;model.add(o);return o
+ }
+ function surface(color,roughness=.78,metalness=0){return new T.MeshStandardMaterial({color,roughness,metalness})}
+ // Split spread with two curved paper leaves and an original botanical print
+ const c=document.createElement('canvas');c.width=1024;c.height=600
+ const ctx=c.getContext('2d')
+ ctx.fillStyle='#fff4db';ctx.fillRect(0,0,1024,600)
+ ctx.fillStyle='#bb683d';ctx.fillRect(38,38,422,516)
+ ctx.fillStyle='#ffcf80';ctx.beginPath();ctx.arc(250,220,141,0,7);ctx.fill()
+ ctx.strokeStyle='#394832';ctx.lineWidth=6
+ for(let i=0;i<7;i++){
+  ctx.beginPath();ctx.moveTo(170,551);ctx.quadraticCurveTo(200,375,115+44*i,330-128*sin(i*.54));ctx.stroke()
+  ctx.fillStyle=i%2?'#526746':'#293c31';ctx.beginPath();ctx.ellipse(115+44*i,330-128*sin(i*.54),31,74,(i-3)*.32,0,7);ctx.fill()
+ }
+ ctx.fillStyle='#543624';ctx.font='italic 58px Georgia,serif';ctx.fillText('Botanica',560,127)
+ for(let i=0;i<22;i++)for(let col of [560,778])ctx.fillRect(col,175+16*i,145+36*sin(i*34+col),3)
+ let grad=ctx.createLinearGradient(450,0,574,0);grad.addColorStop(0,'#59350800');grad.addColorStop(.5,'#59350888');grad.addColorStop(1,'#59350800');ctx.fillStyle=grad;ctx.fillRect(450,0,124,600)
+ let paper=surface(0xffffff);paper.map=new T.CanvasTexture(c);paper.map.colorSpace=T.SRGBColorSpace;paper.side=T.DoubleSide
+ let spread=new T.PlaneGeometry(.398,.229,48,4),v=spread.attributes.position
+ for(let i=0;i<v.count;i++)v.setZ(i,.014*pow(abs(sin(v.getX(i)*15.72)),.69))
+ spread.computeVertexNormals()
+ let book=put('Botanica',spread,paper,2.19,.457,-1.015);book.rotation.x=-Math.PI/2;book.rotateZ(Math.PI)
+ // Wheel-thrown tea set
+ function lathe(name,profile,mat,x,y,z){return put(name,new T.LatheGeometry(profile.map(([r,h])=>new T.Vector2(r,h)),36),mat,x,y,z)}
+ let glaze=surface(0x789476,.27),clay=surface(0xba5d32,.46),tea=surface(0x6b2f0d,.16)
+ for(let i=0;i<2;i++){
+  let x=2.69+i*.109,z=-1.216+i*.019
+  lathe('teacup',[[0,0],[.022,0],[.023,.006],[.036,.017],[.043,.043],[.04,.045],[.035,.03],[.026,.014],[0,.012]],i?clay:glaze,x,.454,z)
+  put('tea',new T.CylinderGeometry(.036,.035,.002,32),tea,x,.487,z)
+ }
+ // Split-leaf philodendron, distinct midribs, side veins and notched margins
+ let px=4.038,pz=-.746
+ lathe('planter',[[0,.024],[.118,.024],[.151,.30],[.162,.302],[.162,.334],[.143,.334],[.139,.306]],clay,px,0,pz)
+ put('soil',new T.CylinderGeometry(.14,.14,.01,40),surface(0x39281a),px,.305,pz)
+ const green=surface(0xffffff,.54);green.side=T.DoubleSide;green.vertexColors=true
+ let P=[],C=[],I=[],stalk=surface(0x64782c),stemG=new T.CylinderGeometry(.0035,.006,1,7),stems=new T.InstancedMesh(stemG,stalk,13)
+ stems.name='V11_petioles';model.add(stems)
+ for(let k=0;k<13;k++){
+  let a=2.4*k,r=.26-.013*k,h=.77+.063*k,length=.34+.045*sin(k*5),base=P.length/3
+  let end=new T.Vector3(px+r*cos(a),h,pz+r*sin(a)),root=new T.Vector3(px,.30,pz)
+  let d=end.clone().sub(root),q=new T.Quaternion().setFromUnitVectors(new T.Vector3(0,1,0),d.clone().normalize())
+  stems.setMatrixAt(k,new T.Matrix4().compose(root.lerp(end,.5),q,new T.Vector3(1,d.length(),1)))
+  for(let i=0;i<=72;i++)for(let j=-10;j<=10;j++){
+   let u=i/72,t=j/10,w=abs(t),phase=(u+.017*Math.sign(t)+.009*k)*Math.PI*6
+   let notch=.72*pow(abs(sin(phase)),22)*sin(Math.PI*u)
+   let side=.145*t*pow(Math.max(.0001,sin(Math.PI*pow(u,.68))),.64)*(1-notch)
+   let f=u*length-.11*w*w*sin(Math.PI*u)
+   let y=h+.10*sin(u*Math.PI)-u*u*(.25-.016*k)-.054*w*w+.013*cos(phase)*w
+   P.push(end.x+f*cos(a)-side*sin(a),y,end.z+f*sin(a)+side*cos(a))
+   let l=(.84+.19*sin(k*11)+.09*sin(phase)+.13*w)*(j===0?2.25:1+.34*pow(abs(cos(phase)),14))
+   C.push(.071*l,.188*l,.031*l)
+   if(i<72&&j<10){let b=base+21*i+j+10;I.push(b,b+1,b+21,b+1,b+22,b+21)}
+  }
+ }
+ let blades=new T.BufferGeometry()
+ blades.setIndex(I);blades.setAttribute('position',new T.Float32BufferAttribute(P,3));blades.setAttribute('color',new T.Float32BufferAttribute(C,3));blades.computeVertexNormals()
+ put('philodendron',blades,green,0,0,0)
+ // Continuous cotton binding, bundled jute tufts in one draw
+ let yarn=surface(0xb69365,.97);yarn.vertexColors=true
+ let pts=[],colors=[],ids=[]
+ for(let side of [-1,1])for(let i=0;i<275;i++){
+  let x=2.59+side*1.432,z=-1.965+.00543*i,d=.022+.008*sin(i*37),t=pts.length/3
+  for(let u of [0,.56,1])for(let s of [-1,1]){
+   pts.push(x+side*d*u,.019-.015*u+.002*sin(i+u*5),z+.0021*s+.003*u*sin(i*14))
+   let l=.79+.19*cos(i*71)-.12*s;colors.push(l,l,l)
+  }
+  for(let j of [t,t+2])ids.push(j,j+1,j+2,j+1,j+3,j+2)
+ }
+ let tufts=new T.BufferGeometry()
+ for(let [name,a] of [['position',pts],['color',colors]])tufts.setAttribute(name,new T.Float32BufferAttribute(a,3))
+ tufts.setIndex(ids);tufts.computeVertexNormals();yarn.side=T.DoubleSide;put('fringe',tufts,yarn,0,0,0)
+ let trim=surface(0x987349,.93)
+ for(let z of [-1.958,-.482])put('selvedge',new T.CylinderGeometry(.005,.005,2.85,8),trim,2.59,.023,z).rotation.z=Math.PI/2
+ // V12. All distances in metres, Y up, Z points towards the entrance.
+ const report={}, world=new T.Vector3(),range=(v,a,b)=>v>=a&&v<=b
+ function measure(key,v){
+  if(!report[key])report[key]=new T.Box3()
+  report[key].expandByPoint(v)
+ }
+ model.updateMatrixWorld(true)
+ model.traverse(o=>{
+  if(!o.isMesh||/^(WALL|WINDOW|CEILING|V11)/.test(o.name))return
+  let g=o.geometry,p=g.attributes.position,n=o.name,inv=o.matrixWorld.clone().invert(),move=false,wrinkle=false
+  let next=new Float32Array(3*p.count)
+  for(let i=0;i<p.count;i++){
+   world.fromBufferAttribute(p,i);world.toArray(next,3*i);world.applyMatrix4(o.matrixWorld)
+   let {x,y,z}=world,label=''
+   if(range(x,-1.50,-1.08)&&range(z,1.695,2.337)&&range(y,.01,.793)){
+    world.x+=.18;label='wc'
+   }else if(range(x,-1.62,-1.55)&&range(z,1.30,2.336)&&range(y,0,2.14)){
+    world.z+=.125*clamp((2.30-z)/.965);label=n.includes('glazing')?'glass':n.includes('countertop')?'threshold':'frame'
+   }else if(range(x,-1,-.532)&&range(z,.882,1.515)&&range(y,.23,1.13)&&(x<-.567||y<1.09||n.includes("black_fittings"))&&!(y>1.09&&x>-.56&&z<1.51&&abs(z-1.2)>.06)){
+    world.z=.87+(z-.89)*.92;world.x=-.535+(x+.535)*.939;label='vanity'
+   }else if(range(x,-.07,.94)&&range(z,-1.79,-1.35)&&range(y,.018,.96)){
+    world.z-=.185;label='chairs'
+   }else if(range(x,.215,.75)&&range(z,-2.48,-1.94)&&range(y,2.12,2.8)){
+    world.y=y>2.62?y:1.69+(y-2.31)*.74
+    world.x=.405+(x-.485)*1.14;world.z=-2.21+(z+2.21)*1.14;label='lantern'
+   }else if(range(x,2.30,2.94)&&range(z,-1.81,-1.15)&&range(y,2.26,2.791)){
+    world.x=2.615+(x-2.615)*1.22;world.z=-1.48+(z+1.48)*1.22;world.y-=.137*clamp((2.79-y)/.26);label='chandelier'
+   }else if((n.includes('woven_stripes')&&range(x,-3.59,-1.68)&&range(z,-3.20,-1.445)||n.includes('soft_warm_ivory')&&range(x,2.16,3.77)&&range(z,1.53,3.18))&&range(y,.38,.66)){
+    const a=x<0?x+2.635:x-2.965,b=abs(z)-2.25
+    let f=.018*sin(10*a+4*b+1.5*sin(6*b))+.014*cos(13*b-7*a)+.009*sin(31*a+9*sin(3*b))+.006*sin(37*b+17*a)
+    let roll=.048*bell((b-.49+.10*sin(a*4))/.093)-.017*bell((b-.35+.10*sin(4*a))/.053)
+    world.y+=clamp((y-.40)*6)*(Math.max(.009,f+roll+.029))
+    wrinkle=true;label='duvet'
+   }
+   if(label){measure(label,world);world.applyMatrix4(inv).toArray(next,3*i);move=true}
+  }
+  if(move){
+   g.setAttribute('position',new T.BufferAttribute(next,3));g.computeBoundingSphere();g.computeBoundingBox()
+   if(wrinkle){
+    let prev=p,sourceNormal=g.attributes.normal;for(let i=0;i<p.count;i++){let a=world.fromBufferAttribute(prev,i).applyMatrix4(o.matrixWorld);if(a.x>2.19&&a.x<3.74&&a.z>1.55&&a.z<3.17&&a.y>.48&&a.y<.66&&sourceNormal.getY(i)<-.48){a.fromBufferAttribute(g.attributes.position,i).applyMatrix4(o.matrixWorld);a.y-=.028;a.applyMatrix4(inv);g.attributes.position.setXYZ(i,a.x,a.y,a.z)}}
+    let normal=g.attributes.normal;g.deleteAttribute('normal');g.computeVertexNormals()
+    let nn=g.attributes.normal,tmp=new T.Vector3()
+    for(let i=0;i<p.count;i++){
+     tmp.fromBufferAttribute(normal,i)
+     let at=world.fromBufferAttribute(g.attributes.position,i).applyMatrix4(o.matrixWorld)
+     if(at.y<.8&&(at.x<-1.67&&at.z<-1.44||at.x>2.15&&at.x<3.78&&at.z>1.52))tmp.lerp(world.fromBufferAttribute(nn,i),.67).normalize()
+     nn.setXYZ(i,tmp.x,tmp.y,tmp.z)
+    }
+   }
+  }
+ })
+ window.v12Bounds=report
+ function add(name,geo,mat,x,y,z){let o=put(name,geo,mat,x,y,z);o.name='V12_'+name;return o}
+ const box=(name,x,y,z,w,h,d,mat)=>add(name,new T.BoxGeometry(w,h,d),mat,x,y,z)
+ const brass=surface(0xbe9056,.33,.71),milk=surface(0xfff4db),walnut=surface(0x80432a,.51)
+ function line(name,points,rad,mat){
+  return add(name,new T.TubeGeometry(new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p))),18,rad,7,false),mat,0,0,0)
+ }
+ // Slim-profile faucet, wall stripe and bentwood foot rails
+ let stripe=box('stripe',-2.66,1.099,-3.681,3.045,.012,.009,milk);stripe.name='WALLDECOR_V12_trim'
+ for(let x of [.145,.725]){
+  line('bentwood',[ [x-.156,.27,-1.634],[x-.172,.255,-1.858],[x,.25,-1.937],[x+.172,.255,-1.858],[x+.156,.27,-1.634]],.009,walnut)
+  line('back',[ [x-.137,.48,-1.60],[x-.127,.70,-1.563],[x,.812,-1.556],[x+.127,.70,-1.563],[x+.137,.48,-1.60]],.009,walnut)
+ }
+ // Wire hoops on washi lamp and spun cap
+ for(let j=-8;j<=8;j++){
+  let t=j/9
+  add('hoop',new T.TorusGeometry(.298*Math.sqrt(1-t*t),.00155,5,48),milk,.405,1.69+.126*t,-2.21).rotation.x=1.570796
+ }
+ add('cap',new T.CylinderGeometry(.026,.043,.039,28),brass,.405,1.824,-2.21)
+ // Flatweave textile and fine ceramic tile
+ function canvasTex(w,h,draw){
+  let canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;draw(canvas.getContext('2d'),w,h)
+  let map=new T.CanvasTexture(canvas);map.colorSpace=T.SRGBColorSpace;map.anisotropy=4;return map
+ }
+ let seed=191,random=()=>((seed=seed*16807%2147483647)/2147483647)
+ let runner=surface(0xffffff,.97)
+ runner.map=canvasTex(512,1024,(c,w,h)=>{
+  c.fillStyle='#a94d32';c.fillRect(0,0,w,h)
+  for(let [l,color] of [[13,'#432e21'],[21,'#dc9866'],[33,'#493d33'],[57,'#deb782'],[64,'#7a3028']]){
+   c.strokeStyle=color;c.lineWidth=10;c.strokeRect(l,l,w-2*l,h-2*l)
+  }
+  function diamond(x,y,r,col){
+   c.fillStyle=col;c.beginPath();c.moveTo(x,y-r);c.lineTo(x+r,y);c.lineTo(x,y+r);c.lineTo(x-r,y);c.fill()
+  }
+  for(let i=0;i<3;i++){
+   let y=223+i*288
+   for(let [r,col] of [[142,'#533326'],[129,'#e6bb88'],[115,'#32473f'],[86,'#b66b40'],[60,'#6d3026'],[40,'#ebcf99'],[20,'#272c27']])diamond(256,y,r,col)
+   for(let s of [-1,1])for(let j=-1;j<=1;j++)diamond(256+148*s,y+93*j,22,'#ffe3ac')
+  }
+  c.fillStyle='#fff3';for(let j=0;j<h;j+=4)c.fillRect(0,j,w,1)
+  c.fillStyle='#12060038';for(let j=0;j<w;j+=3)c.fillRect(j,0,1,h)
+ })
+ box('kilim',-1.261,.008,1.194,.494,.009,.742,runner)
+ const tiles=surface(0xffffff,.37)
+ tiles.map=canvasTex(512,512,(c,w,h)=>{
+  c.fillStyle='#e8dbbe';c.fillRect(0,0,w,h)
+  for(let i=0;i<8;i++)for(let j=0;j<8;j++){
+   c.fillStyle='hsl('+(22+random()*6)+' 47% '+(47+random()*12)+'%)';c.fillRect(i*64+2,j*64+2,60,60)
+   c.fillStyle='#fff3';c.fillRect(i*64+2,j*64+2,60,2)
+  }
+ })
+ box('terracotta',-.559,.976,1.17,.011,.247,.589,tiles)
+ // Counter still life
+ let ivory=surface(0xf7dbac,.32),jade=surface(0x657344,.32)
+ function jar(x,y,z,r,h,material){
+  lathe('canister',[[0,0],[r*.83,0],[r,.014],[r,h-.029],[r*.88,h-.018],[r*.88,h-.012],[0,h-.012]],material,x,y,z)
+  add('lid',new T.CylinderGeometry(r*.95,r*.99,.015,28),walnut,x,y+h-.007,z)
+  add('pull',new T.SphereGeometry(.011,14,10),brass,x,y+h+.006,z)
+ }
+ jar(-5.43,.88,1.61,.071,.20,ivory);jar(-5.25,.88,1.608,.061,.151,jade)
+ jar(-5.42,.88,1.448,.054,.131,clay)
+ // Painted and woven material accents
+ function botanical(x,y,z,size,down=false){
+  let scale=size,mat=surface(0xffffff,.69);mat.vertexColors=true;mat.side=T.DoubleSide
+  let verts=[],cols=[],idx=[]
+  const addPoint=(a,b,c,l)=>{verts.push(a*scale,b*scale,c*scale);cols.push(.104*l,.25*l,.031*l)}
+  for(let j=0;j<22;j++){
+   let a=j*2.4,c=cos(a),s=sin(a),r=.24+random()*.24,drop=.26+random()*.65
+   const node=(t,w=0)=>[r*t*c-w*s,.39*sin(2.65*t)+(down?-.98*drop*t*t:.23*t)-.42*abs(w),r*t*s+w*c]
+   for(let i=0;i<18;i++){
+    let t=i/18,base=verts.length/3
+    for(let u of [t,t+.056])for(let d of [-1,1])addPoint(...node(u,d*.003),.64)
+    idx.push(base,base+1,base+2,base+2,base+1,base+3)
+    if(i<3)continue
+    for(let d of [-1,1]){
+     let b=verts.length/3,w=d*(.081*sin(t*3.07)+.013),l=.55+random()*.74
+     addPoint(...node(t-.026),l*.8);addPoint(...node(t+.03,w*.56),l*1.2);addPoint(...node(t+.108,w),l);addPoint(...node(t+.031),l*.68)
+     idx.push(b,b+1,b+3,b+1,b+2,b+3)
+    }
+   }
+  }
+  let geo=new T.BufferGeometry();geo.setIndex(idx);geo.setAttribute('position',new T.Float32BufferAttribute(verts,3));geo.setAttribute('color',new T.Float32BufferAttribute(cols,3));geo.computeVertexNormals()
+  add('fern',geo,mat,x,y,z)
+  lathe('pot',[[0,0],[.119*size,0],[.163*size,.199*size],[.172*size,.216*size],[0,.216*size]],down?ivory:clay,x,y-.215*size,z)
+ }
+ botanical(-5.162,.975,.327,.44)
+ botanical(3.982,.617,3.29,.31)
+ botanical(-.823,.896,1.388,.235)
+ botanical(1.028,2.14,-2.985,.53,true)
+ for(let a of [0,2.094,4.189])line('hemp',[[1.028,2.79,-2.985],[1.028+.09*cos(a),2.14,-2.985+.09*sin(a)],[1.028,2.027,-2.985]],.003,milk)
+ // Small dining gallery: hand drawn fern study, sun print and a ledge
+ const art=surface(0xffffff,.89)
+ art.map=canvasTex(768,512,(c,w,h)=>{
+  c.fillStyle='#eee1be';c.fillRect(0,0,w,h)
+  c.fillStyle='#bc5d2c';c.beginPath();c.arc(493,199,134,0,7);c.fill()
+  for(let k=0;k<4;k++){
+   c.fillStyle=['#c3a266','#868047','#405440','#283d36'][k];c.beginPath();c.moveTo(0,512)
+   for(let x=0;x<=w;x++)c.lineTo(x,260+39*k+43*sin(x*.008+k*2)+12*sin(.022*x+k)+4*random())
+   c.lineTo(768,512);c.fill()
+  }
+  c.fillStyle='#282f1e'
+  for(let i=0;i<12;i++){
+   let a=.6*random()-.38;c.save();c.translate(145+random()*65,481);c.rotate(a)
+   for(let j=0;j<10;j++){
+    c.fillRect(-1,-24,3,25);c.translate(0,-24)
+    for(let d of [-1,1]){c.beginPath();c.ellipse(14*d,-12,22-j,6,.7*-d,0,7);c.fill()}
+   }
+   c.restore()
+  }
+ })
+ function wallPic(name,x,y,z,w,h,d,mat){
+  let a=box(name,x,y,z,w,h,d,mat);a.name='WALLDECOR_V12_'+name;return a
+ }
+ wallPic('walnut',-.273,1.55,-2.188,.041,.649,.893,walnut)
+ wallPic('mat',-.25,1.55,-2.188,.007,.605,.846,milk)
+ let print=add('woodcut',new T.PlaneGeometry(.732,.488),art,-.245,1.55,-2.188);print.rotation.y=Math.PI/2;print.name='WALLDECOR_V12_print'
+ // Embroidered lumbar cushion, raised border and irregular soft corners
+ let dog=surface(0xffffff,.94)
+ dog.map=canvasTex(768,512,(c,w,h)=>{
+  c.fillStyle='#f6e4c0';c.fillRect(0,0,w,h)
+  function oval(x,y,a,b,r,col){c.fillStyle=col;c.beginPath();c.ellipse(x,y,a,b,r,0,7);c.fill()}
+  let gold='#c6881d',brown='#6c3826'
+  c.strokeStyle=brown;c.lineWidth=12;c.lineCap='round'
+  c.beginPath();c.moveTo(232,271);c.quadraticCurveTo(143,226,141,173);c.stroke()
+  for(let x of [225,279,487,541]){oval(x,337,15,58,.06,gold);oval(x+6,389,22,8,0,brown)}
+  oval(380,274,193,70,0,gold);oval(533,214,49,85,.11,gold);oval(578,181,81,29,.10,gold)
+  oval(534,151,53,38,.2,gold);oval(509,179,27,60,.53,brown);oval(562,151,6,7,0,'#271510');oval(650,176,12,10,0,'#271510')
+  c.strokeStyle='#a52e20';c.beginPath();c.moveTo(495,221);c.lineTo(575,234);c.stroke()
+  for(let i=0;i<30000;i++){c.fillStyle=random()>.5?'#fff2':'#50180014';c.fillRect(768*random(),512*random(),1,4)}
+ })
+ let puff=new T.SphereGeometry(1,56,38),pp=puff.attributes.position
+ const sp=(x,n)=>Math.sign(x)*pow(abs(x),n)
+ for(let i=0;i<pp.count;i++){
+  let a=sp(pp.getX(i),.38),b=sp(pp.getY(i),.42),d=sp(pp.getZ(i),.64)
+  pp.setXYZ(i,a*.232,b*.151+.006*sin(7*a)*b,d*(.089+.004*cos(19*a+4*b))+.018*b)
+  puff.attributes.uv.setXY(i,.5-a*.5,.5+b*.5)
+ }
+ puff.computeVertexNormals()
+ add('hound',puff,dog,2.69,.652,-.066).rotation.z=.056
+ // A separate equirectangular backdrop. Keep the HDR radiance map for lighting.
+ const vista=canvasTex(3072,1536,(c,w,h)=>{
+  let grad=c.createLinearGradient(0,370,0,780);grad.addColorStop(0,'#7cb2d7');grad.addColorStop(.84,'#d9ecf3');grad.addColorStop(1,'#ffefd8')
+  c.fillStyle=grad;c.fillRect(0,0,w,h)
+  for(let i=0;i<180;i++){
+   let x=random()*w,y=525+random()*202
+   let g=c.createRadialGradient(x,y,0,x,y,68);g.addColorStop(0,'#ffffff5a');g.addColorStop(1,'#ffffff00');c.fillStyle=g;c.fillRect(x-68,y-68,136,136)
+  }
+  for(let k=0;k<5;k++){
+   c.fillStyle=['#b9d3d9','#a5bec3','#8eaeac','#849d97','#758e78'][k]
+   c.beginPath();c.moveTo(0,h)
+   for(let u=0;u<=w;u++){
+    let t=u/w*6.28318
+    c.lineTo(u,724+k*23+20*sin(7*t+3*k)+7*sin(31*t)+5*cos(55*t+2*k)+random()*3)
+   }
+   c.lineTo(w,h);c.fill()
+  }
+  for(let i=0;i<72;i++){
+   let x=random()*w,y=797+random()*75,width=32+53*random()
+   c.fillStyle='#e5d9c1';c.fillRect(x,y,width,81);c.fillStyle='#a87259';c.fillRect(x-2,y-4,width+4,6)
+   c.fillStyle='#788985';for(let a=4;a<width-4;a+=9)for(let b=5;b<72;b+=12)c.fillRect(x+a,y+b,5,7)
+  }
+  for(let i=0;i<730;i++){
+   let x=random()*w,y=820+i*1.10+random()*38+sin(x*.02)*24,r=10+random()*31,L=random()*15
+   for(let j=0;j<36;j++){
+    let a=random()*6.28,t=random()*r
+    c.fillStyle='hsl('+(73+random()*30)+' 24% '+(30+L+random()*13-j*.19)+'%)'
+    c.beginPath();c.arc(x+t*cos(a),y+t*sin(a)+.56*j,3+random()*7,0,7);c.fill()
+   }
+  }
+ })
+ vista.mapping=T.EquirectangularReflectionMapping
+ window.v12Vista=vista
+ // Reproject only the old WC footprint on the existing tile atlas.
+ model.traverse(o=>{
+  if(!o.isMesh||!(o.name.includes('square_bathroom_tile')||o.name.startsWith('WALL_south__')))return
+  const uv=o.geometry.attributes.uv1,p=o.geometry.attributes.position
+  if(!uv)return
+  const shifted=new T.Float32BufferAttribute(new Float32Array(p.count*2),2)
+  const raw=i=>new T.Vector2().fromBufferAttribute(uv,i)
+  const pos=i=>new T.Vector3().fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld)
+  for(let i=0;i<p.count;i++)shifted.setXY(i,uv.getX(i),uv.getY(i))
+  const tri=o.geometry.index?.array||Array.from({length:p.count},(_,i)=>i)
+  for(let k=0;k<tri.length;k+=3){
+   let ids=[tri[k],tri[k+1],tri[k+2]],a=pos(ids[0]),b=pos(ids[1]),d=pos(ids[2])
+   let e1=b.sub(a),e2=d.sub(a),nrm=e1.clone().cross(e2).normalize()
+   if(!(Math.abs(nrm.z)>.99&&(a.z>2.33||o.name.startsWith('WALL_south__')&&a.z<.565)||Math.abs(nrm.y)>.99&&a.y<.006))continue
+   let det=e1.lengthSq()*e2.lengthSq()-e1.dot(e2)**2
+   if(det<1e-8)continue
+   let u=(e2.lengthSq()*e1.x-e1.dot(e2)*e2.x)/det,v=(e1.lengthSq()*e2.x-e1.dot(e2)*e1.x)/det
+   let diff=raw(ids[1]).sub(raw(ids[0])).multiplyScalar(u).addScaledVector(raw(ids[2]).sub(raw(ids[0])),v)
+   for(let i of ids){let q=raw(i).addScaledVector(diff,o.name.startsWith('WALL_south__')?.36:-.18);shifted.setXY(i,q.x,q.y)}
+  }
+  o.geometry.setAttribute('shiftedUV',shifted)
+ })
+
+ // V13. Keep original wall and window openings. Camera sees -X on its right.
+ const pieces=[], audit={}
+ model.traverse(o=>{if(/^V11_(planter|soil|petioles|philodendron)$/.test(o.name))o.position.y-=.015});model.updateMatrixWorld(true)
+ function part(name,xyz,size,hex,shape='box',yaw=0,lean=0){
+  pieces.push({name,xyz,size,hex,shape,yaw,lean})
+ }
+ const oak=0xa66b40,woodEdge=0x70452c,linenWhite=0xede4cf,charcoal=0x24211e
+ part('beam',[4.355,2.65,-1.575],[.24,.30,2.27],0xffecd1)
+ part('shelf',[4.124,2.463,-1.575],[.22,.018,4.258],0xc18a56)
+ const palette=[0xf2e8d6,0xd2b894,0xf4e5cc,0xf8eeda,0xe3d4bb,0x995641,0xe1c899,0x658480,0xf2debf,0xe4d8bd,0xdbcbb8,0xdfc695]
+ let rnd=101
+ function rand13(){rnd=rnd*16807%2147483647;return rnd/2147483647}
+ function bookRow(start,end,front,base,small=false){
+  let z=start
+  while(z<end-.043){
+   let w=.021+rand13()*.024,h=(small?.15:.182)+rand13()*.09,d=.134+rand13()*.046,x=front+rand13()*.025
+   let color=palette[Math.floor(rand13()*palette.length)]
+   part('paper',[x+d/2+.006,base+h/2,z+w/2],[d-.012,h-.006,w-.004],0xddc8a2)
+   part('spine',[x+.004,base+h/2,z+w/2],[.009,h,w],color)
+   for(let a of [.001,w-.001])part('cover',[x+d/2,base+h/2,z+a],[d,h,.002],color)
+   let ink=[0x374242,0x344d5f,0x843d2a,0x983f2c,0x5f6c49].includes(color)?0xeed8ae:0x573d2d
+   for(let v of [.13,.17,.83])part('foil',[x-.001,base+h*v,z+w/2],[.001,w*.084,w*.87],ink)
+   part('label',[x-.001,base+h*.64,z+w/2],[.001,.011+rand13()*.032,w*.55],ink)
+   z+=w+.0015
+  }
+ }
+ bookRow(-3.59,-3.12,4.028,2.472)
+ bookRow(-3.04,-2.692,4.033,2.472)
+ bookRow(-.32,.23,4.029,2.472)
+ for(let i=0;i<4;i++)part('stack',[4.117,2.485+i*.026,-.41],[.156,.025,.146],palette[i+1])
+ bookRow(-2.661,-2.158,4.029,2.472)
+ bookRow(-1.994,-1.58,4.029,2.472)
+ bookRow(-1.531,-.963,4.029,2.472)
+ bookRow(-.788,-.484,4.029,2.472)
+ for(let i=0;i<5;i++)part('stack',[4.107,2.486+i*.029,-.88],[.167,.027,.142],palette[i+3],'box',sin(i)*.06)
+ for(let [r,y,h,co] of [[.092,2.783,.031,charcoal],[.075,2.757,.022,0x151415],[.031,2.733,.032,charcoal],[.018,2.711,.014,0xb38452]])
+  part('canopy',[2.603,y,-1.48],[r,h,r],co,'round')
+ // Painted side casements and broad fixed centre, slim oak lining.
+ for(let z of [.38,-.425,-2.725,-3.53])part('jamb',[5.765,1.761,z],[.053,1.77,.065],linenWhite)
+ for(let y of [.905,2.62])part('rail',[5.747,y,-1.575],[.06,.067,3.976],linenWhite)
+ for(let [a,b] of [[-3.495,-2.759],[-.391,.345]]){
+  for(let z of [a+.018,b-.018])part('sash',[5.745,1.762,z],[.054,1.65,.037],0xf7eddc)
+  for(let y of [.955,1.335,2.57])part('sash',[5.745,y,(a+b)/2],[.054,.041,b-a-.074],0xf7eddc)
+  let hz=a< -2?b-.02:a+.02
+  part('lock',[5.704,1.69,hz],[.031,.095,.029],0x98866d)
+  part('lever',[5.677,1.642,hz],[.025,.139,.021],0xe8dbc2)
+ }
+ part('oakSill',[5.683,.902,-1.575],[.176,.048,3.898],oak)
+ part('linenBlind',[5.675,2.549,-1.575],[.061,.156,3.82],0xeee0c8)
+ part('blindHem',[5.666,2.466,-1.575],[.067,.014,3.82],0xa98d69)
+ bookRow(-1.952,-1.54,5.606,.926,true)
+ // Move merged meshes vertex by vertex, keeping both texture sets.
+ model.traverse(o=>{
+  if(!o.isMesh)return
+  let n=o.name,g=o.geometry,p=g.attributes.position
+  let art=n.startsWith('WALLDECOR_')&&/picture_mat|print_[0-3]$|dark_wood_edge/.test(n)
+  let rug=n.includes('coarse_natural_jute'),fringe=/V11_(fringe|selvedge)/.test(n),frame=n.startsWith('WINDOW_frame__V8_honey'),glass=/^WINDOW_WINDOW_glazing(00[12])?__/.test(n),foot=n.includes('amber_teak')
+  if(!(art||rug||fringe||frame||glass||foot))return
+  let inv=o.matrixWorld.clone().invert(),positions=new T.Float32BufferAttribute(new Float32Array(3*p.count),3),colors=[]
+  for(let i=0;i<p.count;i++){
+   vec.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld)
+   let {x,y,z}=vec,tag='',color=[1,1,1]
+   if(art&&range(x,1.97,2.98)&&range(z,.52,.56)&&range(y,1.22,2.25)){vec.x-=.36;tag='gallery'}
+   if(rug&&range(x,1.15,4.03)&&range(z,-1.98,-.46)&&y<.026||fringe){
+    vec.y=.002+(y-.002)*.32;tag='linen'
+    color=fringe?[.52,.39,.25]:[.61,.423,.28]
+   }
+   if(foot&&range(x,1.77,2.99)&&range(z,-1.43,-.81)&&y<.25)vec.y-=.009*clamp((.25-y)/.21)
+   if((frame||glass)&&x>5.77){
+    if(range(z,-.96,-.88))vec.z+=.498
+    if(range(z,-2.28,-2.21))vec.z-=.478
+    tag='window'
+   }
+   if(tag){if(!audit[tag])audit[tag]=new T.Box3();audit[tag].expandByPoint(vec)}
+   colors.push(...color)
+   vec.applyMatrix4(inv);positions.setXYZ(i,vec.x,vec.y,vec.z)
+  }
+  g.setAttribute('position',positions);g.computeBoundingBox();g.computeBoundingSphere()
+  if(rug||fringe){if(fringe&&g.attributes.color){const a=g.attributes.color;for(let i=0;i<a.count;i++)for(let j=0;j<3;j++)colors[3*i+j]*=a.array[3*i+j]}
+   g.setAttribute('color',new T.Float32BufferAttribute(colors,3));o.material.vertexColors=true}
+ })
+ // Batch book components and joinery into three draws.
+ for(let [name,items] of [['CEILING_V13_beam',pieces.filter(p=>p.name==='beam')],['CEILING_V13_shelf',pieces.filter(p=>p.xyz[0]<5&&p.name!=='beam')],['WINDOW_V13_glazing',pieces.filter(p=>p.xyz[0]>=5)]]){
+  let pts=[],normals=[],rgb=[],ind=[],uv=[]
+  for(let {xyz,size,hex,shape,yaw} of items){
+   let g=shape==='round'?new T.CylinderGeometry(size[0],size[2],size[1],48):new T.BoxGeometry(...size)
+   g.rotateY(yaw);g.translate(...xyz)
+   let offset=pts.length/3,co=new T.Color(hex)
+   pts.push(...g.attributes.position.array);normals.push(...g.attributes.normal.array);uv.push(...g.attributes.uv.array)
+   for(let j=0;j<g.attributes.position.count;j++)rgb.push(...co.toArray())
+   for(let j of g.index.array)ind.push(offset+j)
+   g.dispose()
+  }
+  let g=new T.BufferGeometry()
+  for(let [k,data] of Object.entries({position:pts,normal:normals,color:rgb,uv}))g.setAttribute(k,new T.Float32BufferAttribute(data,k==='uv'?2:3))
+  g.setIndex(ind)
+  let mat=surface(0xffffff,.66);mat.vertexColors=true
+  mat.name=name
+  mat.emissive.set(0xffead4)
+  mat.onBeforeCompile=sh=>{sh.fragmentShader=sh.fragmentShader.replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\n totalEmissiveRadiance *= diffuseColor.rgb;')}
+  let batch=new T.Mesh(g,mat);batch.name=name;model.add(batch)
+ }
+ window.details13={pieces,audit}
+ // V14 — preserve the underlying CAD shell and trim only the superseded objects.
+ function clean14(){
+ model.updateMatrixWorld(true)
+ model.traverse(o=>{
+  if(!o.isMesh)return
+  let n=o.name,g=o.geometry,p=g.attributes.position
+  if(n.includes('sage_green'))o.material.color.setRGB(.31,.275,.15)
+  if(n.includes('semisheer_cafe')){o.material.transparent=true;o.material.opacity=.53;o.material.depthWrite=false;o.material.color.setRGB(.93,.92,.87)}
+  let crop=/^V8_honey_cabinet|^Brushed_bronze|^V8_warm_ivory_paper|^Bronze_brass/.test(n)
+  let green=/^V8_warm_handmade|^V9_botanical_(dark|light)|^V7_olive_botanical|^Dark_pot_soil|^V8_planter_rich/.test(n)
+  let chair=/^V8_honey_cabinet|^Warm_dark_wood|^V8_red_cream/.test(n)
+  if(!(crop||green||chair))return
+  let inv=o.matrixWorld.clone().invert(),P=new T.Float32BufferAttribute(new Float32Array(3*p.count),3),remove=new Set()
+  for(let i=0;i<p.count;i++){
+   let v=vec.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld),{x,y,z}=v
+   if(crop&&(x>4.47&&z<-3.08&&y<2.31||n.includes('paper')&&x< -4.12&&y>2.22||n==='Bronze_brass'&&x< -5&&y>.665&&y<.707))remove.add(i)
+   if(n.startsWith('V8_honey_cabinet')&&x< -4.40&&z>-.37&&z<2.37&&range(y,.828,.881))remove.add(i)
+   if(chair&&range(x,3.30,4.32)&&range(z,-2.45,-1.438)&&range(y,.015,.95)){v.x-=.137;v.z+=.21}
+   if(green&&x>4.61&&z< -1.62&&y<1.3)v.z+=1.27
+   v.applyMatrix4(inv);P.setXYZ(i,v.x,v.y,v.z)
+  }
+  if(green||chair){g.setAttribute('position',P);g.computeBoundingSphere();g.computeBoundingBox()}
+  if(remove.size){
+   let arr=g.index?.array||Array.from({length:p.count},(_,i)=>i),idx=[]
+   for(let i=0;i<arr.length;i+=3)if(!remove.has(arr[i])||!remove.has(arr[i+1])||!remove.has(arr[i+2]))idx.push(arr[i],arr[i+1],arr[i+2])
+   g.setIndex(idx)
+  }
+ })
+ }
+ clean14()
+ function studio(){
+ const groups={},V=T.Vector3,PI=Math.PI
+ let area='Balcony'
+ const walnut=0x965732,edge=0xb17a49,honey=0xca8545,bronze=0xc79b54,cream=0xffefd4,black=0x262421,ink=0x42241e,glaze=0xad6037,glass=0x8e999b
+ const grain=canvasTex(512,256,(c,w,h)=>{
+  c.fillStyle='#efddc5';c.fillRect(0,0,w,h)
+  for(let i=0;i<2600;i++){
+   let y=rand13()*h;c.strokeStyle=rand13()<.5?'#82431b12':'#fffbeb26';c.lineWidth=.3+rand13()
+   c.beginPath();for(let x=0;x<=512;x+=8)c.lineTo(x,y+1.3*sin(x*.022+y*.13)+4*sin(x*.009+y*.044)+rand13()*.6)
+   c.stroke()
+  }
+ })
+ function mesh(kind,g,x,y,z,col,rx=0,ry=0,rz=0){
+  const key=area+'_'+kind,Q=groups[key]??={p:[],n:[],u:[],c:[],i:[],kind}
+  g.rotateX(rx);g.rotateY(ry);g.rotateZ(rz);g.translate(x,y,z)
+  let a=g.attributes,base=Q.p.length/3,color=new T.Color(col)
+  Q.p.push(...a.position.array);Q.n.push(...a.normal.array);Q.u.push(...a.uv.array)
+  for(let i=0;i<a.position.count;i++){
+   let lum=1
+   if(area==='Balcony'&&z< -3.26&&y<1.93)lum=.52+.48*clamp((a.position.getZ(i)+3.665)*3.6)
+   if(area==='Balcony'&&y<.89&&z> -2.75)lum=.76+.24*clamp((a.position.getZ(i)+2.29)*2)
+   Q.c.push(color.r*lum,color.g*lum,color.b*lum)
+  }
+  for(let k of g.index.array)Q.i.push(k+base)
+  g.dispose()
+ }
+ function B(x,y,z,w,h,d,col=walnut,kind='wood',angle=0){
+  let g=new T.BoxGeometry(w,h,d),uv=g.attributes.uv
+  if(h>w&&h>d)for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getY(i),uv.getX(i))
+  mesh(kind,g,x,y,z,col,0,angle)
+ }
+ function L(x,y,z,profile,col=cream,type='china'){
+  mesh(type,new T.LatheGeometry(profile.map(q=>new T.Vector2(...q)),28),x,y,z,col)
+ }
+ function C(x,y,z,r,h,col,kind='china',rx=0,rz=0){mesh(kind,new T.CylinderGeometry(r,r,h,24),x,y,z,col,rx,0,rz)}
+ function line(points,r,col,type='metal'){mesh(type,new T.TubeGeometry(new T.CatmullRomCurve3(points.map(a=>new V(...a))),12,r,6),0,0,0,col)}
+ function bowl(x,y,z,r,col){
+  L(x,y,z,[[0,0],[r*.51,0],[r*.53,.01],[r*.8,.023],[r,r*.8],[r-.005,r*.8],[r*.67,.026],[0,.017]],col)
+ }
+ function bottle(x,y,z,col){
+  L(x,y,z,[[0,0],[.039,0],[.04,.17],[.037,.2],[.015,.239],[.014,.296],[.016,.3],[.016,.31],[0,.31]],col,'bottle')
+  C(x,y+.103,z,.0406,.083,0xe8d4ab);C(x,y+.293,z,.016,.041,bronze,'metal')
+  B(x,y+.104,z+.041,.041,.012,.001,ink,'paper')
+ }
+ function pull(x,y,z,s=.105){line([[x-s/2,y,z],[x-s/2,y,z+.019],[x,y,z+.024],[x+s/2,y,z+.019],[x+s/2,y,z]],.0045,bronze)}
+ // Teak cupboard. Glass rail, stemware and asymmetrical open bays
+ B(5.014,1.00,-3.668,1.048,1.876,.025,0x69371f)
+ for(let x of [4.50,5.528])B(x,.991,-3.487,.022,1.894,.389)
+ for(let y of [.069,.47,.947,1.296,1.926])B(5.014,y,-3.48,1.067,.024,.408,edge)
+ B(5.244,1.61,-3.473,.019,.61,.355)
+ B(4.917,.708,-3.478,.018,.455,.366)
+ B(4.88,1.593,-3.466,.716,.008,.343,glass,'glass')
+ B(5.22,1.094,-3.479,.591,.019,.36)
+ for(let x of [4.759,5.269]){
+  B(x,.263,-3.277,.503,.365,.018,walnut)
+  pull(x,.394,-3.264)
+ }
+ for(let i=0;i<3;i++){
+  let x=4.823+i*.145
+  L(x,1.598,-3.49,[[0,0],[.046,.001],[.046,.005],[.007,.009],[.004,.107],[.035,.122],[.057,.146],[.06,.174],[.046,.22],[.042,.22],[.054,.17],[.038,.14],[0,.12]],glass,'glass')
+  L(4.586+i*.081,1.599,-3.367,[[0,0],[.031,0],[.039,.112],[.035,.112],[.028,.01],[0,.01]],0xe4eee6,'glass')
+ }
+ bottle(5.373,1.308,-3.46,0x455132)
+ L(4.66,1.308,-3.48,[[0,0],[.045,0],[.043,.039],[.088,.073],[.094,.139],[.072,.184],[.026,.2],[.026,.244],[.02,.244],[.018,.2]],0xe7c69a)
+ for(let j=0;j<2;j++){
+  let x=5.04+j*.025,z=-3.536+j*.15
+  L(x,1.308,z,[[0,0],[.084,.004],[.09,.086],[.078,.127],[.064,.139],[.064,.15],[0,.15]],j?0xe4bf60:0x96945c)
+  C(x,1.464,z,.073,.017,cream)
+  C(x,1.484,z,.021,.026,walnut)
+ }
+ C(4.716,.859,-3.341,.009,.401,edge,'wood',0,PI/2)
+ for(let j=0;j<4;j++){
+  let x=4.568+j*.096
+  line([[x,.824,-3.32],[x,.867,-3.341],[x,.843,-3.353],[x,.806,-3.353]],.0026,bronze)
+  C(x,.74,-3.324,.037,.082,cream,'china',PI/2)
+  C(x,.74,-3.282,.032,.002,0xb79468)
+  mesh('china',new T.TorusGeometry(.022,.005,8,24),x,.787,-3.343,cream)
+ }
+ B(5.222,.632,-3.461,.501,.292,.302,0xe5cda4,'china')
+ B(5.183,.623,-3.305,.371,.206,.014,0x383438,'metal')
+ B(5.183,.616,-3.296,.314,.153,.009,0x231e19,'bottle')
+ pull(5.183,.731,-3.288,.289)
+ for(let y of [.568,.677])C(5.42,y,-3.291,.028,.036,bronze,'metal',PI/2)
+ for(let j=0;j<3;j++)bowl(5.045+j*.149,.96,-3.422,.063,[cream,glaze,0x6d774f][j])
+ // Woven basket
+ C(5.326,2.055,-3.484,.137,.23,0x794624,'wood')
+ for(let j=0;j<19;j++)C(5.326,1.947+j*.012,-3.484,.139,.006,0xad7040,'wood')
+ C(5.326,2.174,-3.484,.148,.021,0x714124,'wood')
+ // Open peninsula with the end bay facing the room and a second bay along the side
+ B(4.529,.905,-2.253,.544,.038,.903,honey)
+ B(4.529,.075,-2.253,.505,.03,.857,honey)
+ for(let x of [4.286,4.774])B(x,.48,-1.958,.026,.879,.279,honey)
+ B(4.774,.48,-2.385,.026,.867,.575,honey)
+ for(let z of [-2.675,-2.11])B(4.528,.48,z,.499,.879,.022,honey)
+ B(4.528,.494,-2.248,.506,.022,.861,honey)
+ B(4.528,.708,-1.962,.494,.02,.273,honey)
+ B(4.53,.037,-2.249,.46,.068,.81,0x7a492c)
+ for(let i=0;i<12;i++){
+  let h=.292+.082*rand13(),x=4.324+i*.037
+  B(x,.09+h/2,-1.976,.035,h,.219,palette[i],'paper')
+  for(let v=0;v<4;v++)B(x,.116+h*.69+v*.014,-1.865,.009,.006,.002,0x7c6246,'paper')
+ }
+ function stack(x,y,z,w,d,count){
+  for(let i=0;i<count;i++){
+   let a=(rand13()-.5)*.098
+   B(x,y+.016,z,w,.031,d,palette[(i+4)%12],'paper',a)
+   B(x,y+.016,z,w-.003,.025,d+.003,0xe3c7a1,'paper',a)
+   y+=.033
+  }
+ }
+ for(let x of [4.425,4.646])stack(x,.505,-1.963,.206,.233,5)
+ for(let x of [4.425,4.646])stack(x,.718,-1.963,.206,.233,4)
+ for(let z of [-2.537,-2.258])for(let y of [.091,.506])stack(4.448,y,z,.316,.226,6)
+ // Bottle lamp, saucer and art folio
+ L(4.447,.925,-2.562,[[0,0],[.049,.004],[.046,.172],[.037,.22],[.014,.29],[.015,.36],[0,.36]],0x247342,'bottle')
+ mesh('china',new T.CylinderGeometry(.058,.09,.129,36),4.447,1.327,-2.562,0xabb265)
+ C(4.48,.934,-2.347,.086,.016,ink)
+ bowl(4.48,.944,-2.347,.055,glaze)
+ for(let side of [-1,1]){
+  B(4.532,.935,-2.041+side*.104,.32,.019,.202,0xe4d2ae,'paper')
+  let page=new T.PlaneGeometry(.319,.206,6,22),v=page.attributes.position
+  for(let i=0;i<v.count;i++)v.setZ(i,.018*Math.cos(v.getY(i)*15))
+  page.computeVertexNormals()
+  mesh(side<0?'photo':'page',page,4.532,.946,-2.041+side*.104,0xffffff,-PI/2)
+ }
+ // Knotted ends under hanging fern
+ for(let i=0;i<11;i++)line([[4.854,2.217,-2.39],[4.857,2.162,-2.39],[4.84+rand13()*.034,2.049+.03*rand13(),-2.4+.02*rand13()]],.002,0xb6905b,'wood')
+ for(let i=0;i<3;i++){
+   let x=5.027+i*.139
+   C(x,1.194,-3.43,.047,.161,[0x413026,0x836844,0x515937][i],'bottle')
+   C(x,1.285,-3.43,.043,.017,bronze,'metal')
+   C(x,1.184,-3.43,.048,.053,0xc8b38c)
+ }
+ area='Kitchen'
+ // Landing shelf faces the entry, no modification of window, appliances or plumbing.
+ const x0=-3.19,z0=.473
+ B(x0,.888,z0,.485,.038,.528,honey)
+ B(x0,.438,.233,.446,.86,.023,woodEdge)
+ for(let z of [.233,.714])B(x0,.44,z,.443,.867,.022,honey)
+ for(let h of [.066,.276,.48,.681])B(x0,h,z0,.444,.021,.47,honey)
+ B(x0-.21,.444,z0,.019,.848,.473,woodEdge)
+ for(let j=0;j<4;j++)for(let i=0;i<2;i++){
+  let y=[.077,.287,.491,.692][j]
+  bowl(-3.125,y,.36+i*.214,.085+i*.008,[ink,cream,glaze,0x535749][(j+i)%4])
+  if(i===j%2)bowl(-3.125,y+.025,.36+i*.214,.082,cream)
+ }
+ L(-3.197,.907,.469,[[0,0],[.148,0],[.159,.014],[.158,.172],[.145,.21],[.131,.217],[0,.218]],0xf2dfbc)
+ C(-3.197,1.112,.469,.149,.011,bronze,'metal')
+ L(-3.197,1.12,.469,[[0,0],[.146,0],[.124,.046],[.053,.087],[0,.09]],cream)
+ C(-3.197,1.216,.469,.044,.029,walnut)
+ for(let [x,r,k] of [[-3.041,.054,bronze],[-3.035,.046,cream]])C(x,1.02,.469,r,.014,k,'china',0,PI/2)
+ B(-3.022,1.02,.469,.015,.009,.052,ink,'metal')
+ // Solid wood edge, brass cup pulls, framed sage doors
+ for(let [x,z,w,d] of [[-5.333,.146,.616,1.012],[-5.333,1.799,.616,1.122],[-5.592,.945,.098,.586],[-5.075,.945,.100,.586],[-4.721,-.06,.607,.60],[-4.721,2.06,.607,.60]])
+  B(x,.855,z,w,.05,d,honey)
+ 
+ B(-5.019,.855,1.00,.024,.054,1.52,honey)
+ for(let z of [.251,1.749])B(-4.714,.855,z,.606,.053,.022,honey)
+ for(let z of [.456,1,1.544]){
+  for(let y of [.115,.766])B(-5.021,y,z,.013,.024,.49,0xf9f9f7,'paint')
+  for(let a of [-.234,.234])B(-5.021,.442,z+a,.013,.65,.022,0xf9f9f7,'paint')
+  if(z>1.3){
+   for(let y of [.313,.554])B(-5.015,y,z,.009,.008,.516,0x85827c,'paint')
+   for(let y of [.237,.474,.707]){
+    line([[-5.018,y,z-.062],[-4.984,y+.013,z-.044],[-4.982,y+.013,z+.044],[-5.018,y,z+.062]],.009,bronze)
+    B(-5.002,y+.017,z,.027,.015,.095,bronze,'metal')
+   }
+  }else C(-4.996,.69,z+(z<.5?.17:-.17),.018,.041,bronze,'metal',0,PI/2)
+ }
+ for(let y of [.293,.547])B(-4.738,y,1.746,.552,.007,.009,0x85827c,'paint')
+ for(let y of [.218,.467,.701])line([[-4.8035,y,1.753],[-4.8035,y,1.734],[-4.73,y,1.729],[-4.6565,y,1.734],[-4.6565,y,1.753]],.0045,bronze)
+ // Translucent gathered curtain tabs & turned brass pendant
+ for(let j=0;j<16;j++)B(-5.535,2.446,-.043+j*.127,.025,.121,.05,0xe9ddc1,'paper')
+ for(let i=0;i<4;i++){
+  const x=-4.93+i*.119
+  L(x,1.913,.188,[[0,0],[.034,0],[.041,.105],[.036,.11],[.032,.025],[0,.022]],i%2?ink:cream)
+ }
+ 
+ C(-4.305,2.777,.91,.066,.041,black,'metal')
+ C(-4.305,2.395,.91,.005,.278,black,'metal')
+ C(-4.305,2.272,.91,.031,.068,bronze,'metal')
+ mesh('china',new T.CylinderGeometry(.029,.164,.191,44,1,true),-4.305,2.154,.91,cream)
+ C(-4.305,2.059,.91,.163,.008,0xffecc5,'light')
+ C(-4.305,2.248,.91,.033,.022,walnut)
+ // Stainless hood surround, wok, stockpot
+ B(-4.73,2.243,2.182,.32,1.112,.323,0xdcdedd,'metal')
+ B(-4.73,1.661,2.057,.577,.041,.575,0xcfd3d4,'metal')
+ B(-4.73,1.636,1.773,.569,.029,.018,black,'metal')
+ L(-4.855,.968,2.16,[[.04,0],[.09,.024],[.129,.073],[.125,.077],[.086,.035],[.036,.005]],black,'metal')
+ line([[-4.742,1.028,2.14],[-4.694,1.041,2.133],[-4.498,1.102,2.11]],.016,ink,'wood')
+ C(-4.606,.982,1.947,.104,.092,0xb08a57)
+ C(-4.606,1.035,1.947,.112,.021,cream)
+ C(-4.606,1.06,1.947,.025,.037,black,'metal')
+ // Spice cubby, cutting boards, nested bowls and a trailing vine
+ for(let x of [-5.42,-5.082])B(x,1.424,2.233,.017,.489,.224,walnut)
+ for(let h of [1.18,1.483,1.674])B(-5.251,h,2.233,.357,.018,.225,edge)
+ for(let i=0;i<3;i++){
+  let x=-5.366+i*.114
+  C(x,1.29,2.208,.039,.197,[ink,0x917636,0x6a5223][i],'bottle')
+  C(x,1.4,2.208,.019,.042,bronze,'metal')
+  C(x,1.435,2.208,.012,.04,cream)
+  bowl(x,1.493,2.214,.052,0x76593c)
+ }
+ for(let i=0;i<2;i++){
+  C(-5.522+i*.04,1.022,1.836-i*.08,.128,.021,i?honey:walnut,'wood',0,PI/2)
+  B(-5.522+i*.04,1.198,1.836-i*.08,.021,.207,.044,i?honey:walnut)
+ }
+ B(-5.339,1.754,2.154,.36,.022,.319,honey)
+ for(let i=0;i<5;i++)bowl(-5.341,1.767+i*.017,2.165,.089,cream)
+ C(-5.426,1.827,2.044,.065,.122,0x646033)
+ for(let j=0;j<3;j++){
+  let vine=[]
+  for(let i=0;i<=10;i++){
+   let u=i/10,x=-5.413+.093*sin(u*6+j),y=1.91-(.49+j*.072)*u,z=2.033-.186*u-.158*sin(u*3.14)
+   vine.push([x,y,z])
+   let g=new T.SphereGeometry(1,10,7);g.scale(.012,.054,.029)
+   mesh('plant',g,x,y,z+.03*(i%2?1:-1),i%3?0x527333:0x83933a,(i%2?1:-1)*.63,j,.16)
+  }
+  line(vine,.0026,0x526232,'plant')
+ }
+ // Fruit on wire tray
+ for(let i=0;i<5;i++)mesh('metal',new T.TorusGeometry(.089+i*.011,.002,5,32),-5.217,.891+i*.023,1.45,bronze,PI/2)
+ for(let i=0;i<12;i++){
+  let a=i*PI/6
+  line([[-5.217,.891,1.45],[-5.217+.09*cos(a),.899,1.45+.09*sin(a)],[-5.217+.133*cos(a),.988,1.45+.133*sin(a)]],.002,bronze)
+ }
+ for(let i=0;i<5;i++)mesh('china',new T.SphereGeometry(.042,20,12),-5.217+.064*sin(1.257*i),.942+.008*i,1.45+.064*cos(1.257*i),i%2?0x97aa43:0xe1aa3f)
+ for(let [key,q] of Object.entries(groups)){
+  let g=new T.BufferGeometry()
+  for(let [k,data] of Object.entries({position:q.p,normal:q.n,uv:q.u,color:q.c}))g.setAttribute(k,new T.Float32BufferAttribute(data,k==='uv'?2:3))
+  g.setIndex(q.i)
+  let kind=q.kind,m=surface(0xffffff,({glass:.12,bottle:.21,metal:.29,china:.34,wood:.54})[kind]||.8,kind==='metal'?.53:0)
+  m.vertexColors=true;m.side=T.DoubleSide
+  if(kind==='wood'){m.map=grain;m.bumpMap=grain;m.bumpScale=.0008}
+  if(kind==='glass'){m.transparent=true;m.opacity=.21;m.depthWrite=false}
+  if(kind==='photo'||kind==='page')m.map=paper.map
+  m.name='Craft14'+key;m.userData.fill=kind==='light'?1.6:key.startsWith('Balcony')?.37:.36
+  m.emissive.set(0xffead6)
+  m.onBeforeCompile=sh=>{sh.fragmentShader=sh.fragmentShader.replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\n totalEmissiveRadiance *= diffuseColor.rgb;')}
+  let item=new T.Mesh(g,m);item.name='V14_'+key;model.add(item)
+ }
+ }
+ studio()
+ window.homeModel=model;window.T=T
+
+
+}
+(async()=>{
+ let r=await fetch('../v10/index.html?build=10-balanced')
+ if(!r.ok)throw Error('基础模型未载入')
+ let html=await r.text()
+ function edit(a,b){if(!html.includes(a))throw Error('模型版本不匹配');html=html.replace(a,()=>b)}
+ edit('model.traverse(o=>{', ';('+refine.toString()+')(T,model);model.traverse(o=>{')
+ edit('V10 全屋细化','V15 白色厨房')
+ edit('暖木全屋</h1>','暖木全屋 · 15</h1>')
+ edit('[[.32,1.52,-2.35],[2.75,1.12,.01],68]','(innerWidth<innerHeight*.62?[[1.30,1.41,-3.27],[2.82,1.08,-.82],102]:[[1.18,1.41,-3.26],[2.98,1.05,-.97],innerWidth<innerHeight?93:62])')
+ edit('[[.92,1.52,-1.88],[2.48,.43,-1.10],48]','[[.96,1.7,-2.1],[2.49,.52,-1.02],innerWidth<innerHeight?69:52]')
+ edit('[[-1.06,1.55,.64],[-1.45,.90,2.04],85]','[[-1.08,1.84,.64],[-1.45,.75,1.86],94]')
+ edit("if(new URLSearchParams(location.search).get('view')==='living'){activeRoom('living');interior(...rooms.living)}","let start=new URLSearchParams(location.search).get('view');if(Object.hasOwn(rooms,start)){activeRoom(start);interior(...rooms[start])}")
+ edit('[.53,2.35,-2.2,12],[2.61,2.35,-1.475,14]','[.405,1.66,-2.21,4],[2.61,2.25,-1.475,10]')
+ edit('m.envMapIntensity=dark?.018:usingGI?.22:.39','m.envMapIntensity=dark?.018:usingGI?(m.lightMap ? .22:.48):.39')
+ edit('[[2.65,1.45,-1.10],[.38,1.02,-2.24],65]','[[2.56,1.36,-.79],[.38,1.15,-2.24],63]')
+ edit('new T.Color(0x263044):hdr','new T.Color(0x263044):window.v12Vista')
+ edit('model.updateMatrixWorld(true);', 'model.updateMatrixWorld(true);'+" for(let o of meshes)if(o.geometry.attributes.shiftedUV){\n  const m=o.material\n  m.onBeforeCompile=shader=>{\n   shader.vertexShader='attribute vec2 shiftedUV; varying vec2 vTile; varying vec3 vMetric;\\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\\n vTile=shiftedUV; vMetric=(modelMatrix*vec4(position,1.)).xyz;')\n   const chunk=T.ShaderChunk.lights_fragment_maps.replace('texture2D( lightMap, vLightMapUv )','texture2D(lightMap,mix(vLightMapUv,vTile,(1.0-smoothstep(.54,.82,abs(vMetric.x-2.31)))*(1.0-smoothstep(.52,.77,abs(vMetric.y-1.73)))*(1.0-smoothstep(.56,.62,vMetric.z))+(1.0-smoothstep(.27,.38,abs(vMetric.x+1.11)))*smoothstep(1.50,1.69,vMetric.z)*(1.0-smoothstep(.81,1.21,vMetric.y))))')\n   shader.fragmentShader='varying vec2 vTile; varying vec3 vMetric;\\n'+shader.fragmentShader.replace('#include <lights_fragment_maps>',chunk)\n  }\n  m.customProgramCacheKey=()=> 'tile-remap-12'\n }\n")
+ edit('o.material.color.set(0xffffff)','o.material.color.set(0xffedda)')
+ edit('<button id="living">客厅</button>','<button id="living">客厅</button><button id="balcony">阳台</button>')
+ edit('const rooms={','const rooms={balcony:[[innerWidth<innerHeight*.62?1.77:2.23,1.47,-1.58],[4.41,1.61,-1.58],innerWidth<innerHeight?98:74],')
+ edit('for(let m of mats){m.envMapIntensity','for(let m of mats){if(m.name.includes("_V13_"))m.emissiveIntensity=dark?0:(m.name.includes("glazing")?.62:m.name.includes("beam")?.46:.34);m.envMapIntensity')
+ edit('[[3.8,1.55,-1.71],[5.05,1.15,-3.47],70]','[[4.355,1.35,-.715],[4.948,1.21,-3.13],innerWidth<innerHeight?68:58]')
+ edit('[[-2.86,1.58,.43],[-5.2,.94,1.15],72]','[[-2.63,1.435,1.02],[-5.25,1.155,1.026],innerWidth<innerHeight*.62?91:innerWidth<innerHeight?77:66]')
+ edit('for(let m of mats){if(m.name.includes("_V13_"))','for(let m of mats){if(m.name.startsWith("Craft14"))m.emissiveIntensity=dark?0:m.userData.fill;if(m.name.includes("_V13_"))')
+ edit('<button id="storage">储物柜</button>','')
+ edit('<button id="balcony">阳台</button>','<button id="balcony">阳台</button><button id="storage">储物柜</button>')
+ edit('function draw(){','function draw(){uniforms.exposure.value=dark?1.16:inside&&intPos.x< -1.9&&intPos.z>0?.49:giEnabled?1.08:.98;')
+ edit('<button id="kitchen">厨房</button>','<button id="kitchen">厨房</button><button id="stove">灶台</button><button id="pantry">碗架</button>')
+ edit('const rooms={balcony:', 'const rooms={stove:[[-3.82,1.43,.63],[-4.73,1.38,2.05],innerWidth<innerHeight?72:60],pantry:[[-2.18,.82,.022],[-3.135,.56,.454],innerWidth<innerHeight?84:78],balcony:')
+ edit('for(let {o} of wallEntries){',';('+finish15.toString()+')(T,model,mats);for(let {o} of wallEntries){')
+ edit('let usingGI=!!lm&&giEnabled&&!dark','let usingGI=!!lm&&giEnabled&&!dark;window.gi15.value=dark?-1:usingGI?1:0')
+ edit('m.envMapIntensity=dark?.018:usingGI?(m.lightMap ? .22:.48):.39','m.envMapIntensity=dark?.018:m.userData.steel15?.68:usingGI?(m.lightMap ? .22:.48):.39')
+ edit('临时 GI 24 采样（去噪）','厨房 GI 256 · 全屋 24')
+ document.open();document.write(html);document.close()
+})().catch(e=>{document.body.textContent=e.message+'，请刷新重试。'})
+</script></body></html>
