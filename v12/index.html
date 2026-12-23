@@ -148,7 +148,7 @@ function refine(T,model){
     world.x+=.18;label='wc'
    }else if(range(x,-1.62,-1.55)&&range(z,1.30,2.336)&&range(y,0,2.14)){
     world.z+=.125*clamp((2.30-z)/.965);label=n.includes('glazing')?'glass':n.includes('countertop')?'threshold':'frame'
-   }else if(range(x,-1,-.532)&&range(z,.882,1.515)&&range(y,.23,1.13)){
+   }else if(range(x,-1,-.532)&&range(z,.882,1.515)&&range(y,.23,1.13)&&(x<-.567||y<1.09||n.includes("black_fittings"))&&!(y>1.09&&x>-.56&&z<1.51&&abs(z-1.2)>.06)){
     world.z=.87+(z-.89)*.92;world.x=-.535+(x+.535)*.939;label='vanity'
    }else if(range(x,-.07,.94)&&range(z,-1.79,-1.35)&&range(y,.018,.96)){
     world.z-=.185;label='chairs'
