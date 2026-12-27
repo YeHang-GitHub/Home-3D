@@ -1675,10 +1675,9 @@ html=html.replace('<button id="lamp" aria-pressed="false">\\u5f00\\u706f</button
 html=html.replace('<button id="auto33" aria-pressed="true">\\u81ea\\u52a8</button>','');
 html=html.replace("$('lamp').onclick=()=>{on=!on;lighting()}", '');
 html=html.replace("$('auto33').onclick=()=>schedule33('auto')", '');
-html=html.replace('</header>', '<nav id="times"><button id="day" aria-pressed="false">白天</button><button id="night" aria-pressed="false">夜晚</button></nav></header>');
+html=html.replace('</body>', '<nav id="times"><button id="day" aria-pressed="false">白天</button><button id="night" aria-pressed="false">夜晚</button></nav></body>');
 html=html.replace('function tick33(){const night=night33();if(dark!==night){dark=night;lighting()}}', "let manualTime=false;function tick33(){if(!manualTime){const night=night33();if(dark!==night){dark=night;lighting()}}}");
 html=html.replace('setInterval(tick33,15000)', "$('day').onclick=()=>{manualTime=true;dark=false;on=true;lighting();$('day').setAttribute('aria-pressed','true');$('night').setAttribute('aria-pressed','false')};$('night').onclick=()=>{manualTime=true;dark=true;on=true;lighting();$('day').setAttribute('aria-pressed','false');$('night').setAttribute('aria-pressed','true')};$('day').setAttribute('aria-pressed',String(!dark));$('night').setAttribute('aria-pressed',String(dark));setInterval(tick33,15000)");
 document.open();document.write(html);document.close()
 })().catch(e=>{document.body.textContent=e.message+'，请刷新重试。'})
 </script></body></html>
-
